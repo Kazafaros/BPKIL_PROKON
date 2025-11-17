@@ -1,0 +1,181 @@
+/* InteractiveMap Legend Styles */
+
+.legendContainer {
+	background: white;
+	padding: 16px;
+	border-radius: 8px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+	font-family: system-ui, -apple-system, sans-serif;
+	max-width: 280px;
+}
+
+.legendTitle {
+	font-weight: bold;
+	font-size: 14px;
+	color: #111;
+	margin: 0 0 12px 0;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.legendContent {
+	border-top: 1px solid #e5e7eb;
+	padding-top: 12px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.legendItem {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+}
+
+.legendColorBadge {
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	flex-shrink: 0;
+	margin-top: 2px;
+}
+
+.legendItemText p:first-child {
+	font-weight: 600;
+	font-size: 13px;
+	margin: 0;
+}
+
+.legendItemText p:last-child {
+	font-size: 12px;
+	color: #666;
+	margin: 4px 0 0 0;
+}
+
+.legendItemGood p:first-child {
+	color: #15803d;
+}
+
+.legendItemWarning p:first-child {
+	color: #854d0e;
+}
+
+.legendItemCritical p:first-child {
+	color: #991b1b;
+}
+
+.legendFooter {
+	font-size: 11px;
+	color: #999;
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #e5e7eb;
+}
+
+/* Map Container */
+.mapWrapper {
+	width: 100%;
+	height: 500px;
+	border-radius: 12px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+}
+
+.mapContainer {
+	height: 100%;
+	width: 100%;
+	z-index: 0;
+}
+
+/* Marker Styles */
+.markerIcon {
+	background-color: var(--marker-color);
+	border: 3px solid white;
+	border-radius: 50%;
+	width: 24px;
+	height: 24px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+	cursor: pointer;
+}
+
+.markerIcon span {
+	color: white;
+	font-weight: bold;
+	font-size: 12px;
+}
+
+/* Popup Styles */
+.popupContent {
+	width: 224px;
+	padding: 12px;
+}
+
+.popupTitle {
+	font-weight: bold;
+	color: #111;
+	margin-bottom: 8px;
+	font-size: 16px;
+}
+
+.popupStatusBadge {
+	padding: 2px 8px;
+	border-radius: 9999px;
+	font-size: 12px;
+	font-weight: bold;
+	color: white;
+	display: inline-block;
+	margin-right: 8px;
+}
+
+.popupStatusBadge.good {
+	background-color: #22c55e;
+}
+
+.popupStatusBadge.warning {
+	background-color: #eab308;
+}
+
+.popupStatusBadge.critical {
+	background-color: #ef4444;
+}
+
+.popupWQI {
+	font-size: 18px;
+	font-weight: bold;
+	display: inline-block;
+}
+
+.popupParametersGrid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+	background-color: #f9fafb;
+	padding: 8px;
+	border-radius: 8px;
+	margin-top: 8px;
+}
+
+.popupParameterItem {
+	font-size: 12px;
+}
+
+.popupParameterLabel {
+	color: #666;
+	font-size: 12px;
+	margin-bottom: 4px;
+}
+
+.popupParameterValue {
+	font-weight: bold;
+	color: #111;
+}
+
+.popupTimestamp {
+	font-size: 12px;
+	color: #999;
+	margin-top: 8px;
+}

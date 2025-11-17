@@ -1,0 +1,277 @@
+/* DynamicTable Component Styles */
+
+.tableContainer {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	background: white;
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.controlsRow {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+}
+
+.searchWrapper {
+	flex: 1;
+	min-width: 250px;
+	position: relative;
+}
+
+.searchInput {
+	width: 100%;
+	padding: 10px 12px 10px 40px;
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+	font-size: 14px;
+	transition: border-color 0.2s;
+}
+
+.searchInput:focus {
+	outline: none;
+	border-color: #0077b6;
+	box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.1);
+}
+
+.searchIcon {
+	position: absolute;
+	left: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #9ca3af;
+	width: 18px;
+	height: 18px;
+}
+
+.filterSelect {
+	padding: 10px 12px;
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+	font-size: 14px;
+	cursor: pointer;
+	background: white;
+	transition: border-color 0.2s;
+}
+
+.filterSelect:focus {
+	outline: none;
+	border-color: #0077b6;
+	box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.1);
+}
+
+.exportButton {
+	padding: 10px 16px;
+	background: #10b981;
+	color: white;
+	border: none;
+	border-radius: 8px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.2s, transform 0.1s;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.exportButton:hover {
+	background: #059669;
+}
+
+.exportButton:active {
+	transform: scale(0.98);
+}
+
+.exportIcon {
+	width: 16px;
+	height: 16px;
+}
+
+.statsRow {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #e5e7eb;
+}
+
+.dataCount {
+	font-size: 14px;
+	color: #4b5563;
+	font-weight: 500;
+}
+
+.tableWrapper {
+	overflow-x: auto;
+}
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+}
+
+.thead {
+	background: #f3f4f6;
+	border-bottom: 2px solid #d1d5db;
+}
+
+.th {
+	padding: 12px;
+	text-align: left;
+	font-weight: 700;
+	color: #1f2937;
+	user-select: none;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: background 0.2s;
+}
+
+.th:hover {
+	background: #e5e7eb;
+}
+
+.thSortable {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.sortIcon {
+	width: 16px;
+	height: 16px;
+	opacity: 0.6;
+	transition: opacity 0.2s;
+}
+
+.th:hover .sortIcon {
+	opacity: 1;
+}
+
+.tbody tr {
+	border-bottom: 1px solid #e5e7eb;
+	transition: background 0.2s;
+}
+
+.tbody tr:hover {
+	background: #f9fafb;
+}
+
+.td {
+	padding: 12px;
+	color: #374151;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.valueBadge {
+	display: inline-block;
+	padding: 4px 8px;
+	border-radius: 6px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.valueBadge.good {
+	background: rgba(22, 163, 74, 0.1);
+	color: #15803d;
+	border-left: 3px solid #15803d;
+	padding-left: 6px;
+}
+
+.valueBadge.warning {
+	background: rgba(202, 138, 4, 0.1);
+	color: #a16207;
+	border-left: 3px solid #a16207;
+	padding-left: 6px;
+}
+
+.valueBadge.critical {
+	background: rgba(220, 38, 38, 0.1);
+	color: #991b1b;
+	border-left: 3px solid #991b1b;
+	padding-left: 6px;
+}
+
+.summaryGrid {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 2px solid #e5e7eb;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 16px;
+}
+
+.summaryCard {
+	background: #f3f4f6;
+	padding: 12px;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.summaryLabel {
+	font-size: 12px;
+	color: #666;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.summaryValue {
+	font-size: 18px;
+	font-weight: bold;
+	color: #0077b6;
+}
+
+.emptyState {
+	padding: 40px 20px;
+	text-align: center;
+	color: #999;
+}
+
+.emptyIcon {
+	width: 48px;
+	height: 48px;
+	margin: 0 auto 12px;
+	opacity: 0.5;
+}
+
+.emptyText {
+	font-size: 14px;
+	margin-bottom: 4px;
+}
+
+.emptySubtext {
+	font-size: 12px;
+	color: #bbb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.controlsRow {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.searchWrapper {
+		min-width: 100%;
+	}
+
+	.tableWrapper {
+		font-size: 12px;
+	}
+
+	.td,
+	.th {
+		padding: 8px;
+	}
+
+	.summaryGrid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}

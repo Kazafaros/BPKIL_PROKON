@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-display bg-white text-gray-900;
+  }
+}
+
+@layer utilities {
+  .gradient-ocean {
+    background: linear-gradient(135deg, #0077b6 0%, #00b4d8 100%);
+  }
+  
+  .gradient-ocean-light {
+    background: linear-gradient(135deg, #0077b6 0%, #00b4d8 50%, #90e0ef 100%);
+  }
+}
+

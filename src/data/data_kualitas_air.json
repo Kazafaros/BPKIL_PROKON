@@ -1,0 +1,173 @@
+[
+  {
+    "lokasi": "Pantai Anyer",
+    "tahun": 2021,
+    "pH": 7.6,
+    "salinitas": 30.2,
+    "suhu": 28.5,
+    "do": 6.2,
+    "tss": 25,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Anyer",
+    "tahun": 2022,
+    "pH": 7.7,
+    "salinitas": 30.5,
+    "suhu": 28.8,
+    "do": 6.4,
+    "tss": 23,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Anyer",
+    "tahun": 2023,
+    "pH": 7.8,
+    "salinitas": 30.8,
+    "suhu": 29.1,
+    "do": 6.5,
+    "tss": 22,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Anyer",
+    "tahun": 2024,
+    "pH": 7.9,
+    "salinitas": 31.0,
+    "suhu": 29.5,
+    "do": 6.8,
+    "tss": 20,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Anyer",
+    "tahun": 2025,
+    "pH": 8.0,
+    "salinitas": 31.2,
+    "suhu": 29.8,
+    "do": 7.0,
+    "tss": 18,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Carita",
+    "tahun": 2021,
+    "pH": 7.5,
+    "salinitas": 31.0,
+    "suhu": 28.3,
+    "do": 6.0,
+    "tss": 28,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Carita",
+    "tahun": 2022,
+    "pH": 7.6,
+    "salinitas": 31.2,
+    "suhu": 28.6,
+    "do": 6.2,
+    "tss": 26,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Carita",
+    "tahun": 2023,
+    "pH": 7.7,
+    "salinitas": 31.5,
+    "suhu": 28.9,
+    "do": 6.3,
+    "tss": 25,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Pantai Carita",
+    "tahun": 2024,
+    "pH": 7.5,
+    "salinitas": 31.2,
+    "suhu": 28.9,
+    "do": 6.2,
+    "tss": 25,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Tanjung Lesung",
+    "tahun": 2021,
+    "pH": 8.0,
+    "salinitas": 30.0,
+    "suhu": 29.0,
+    "do": 7.0,
+    "tss": 20,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Tanjung Lesung",
+    "tahun": 2022,
+    "pH": 8.1,
+    "salinitas": 30.2,
+    "suhu": 29.3,
+    "do": 7.1,
+    "tss": 19,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Tanjung Lesung",
+    "tahun": 2023,
+    "pH": 8.1,
+    "salinitas": 30.1,
+    "suhu": 29.8,
+    "do": 7.1,
+    "tss": 18,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Tanjung Lesung",
+    "tahun": 2024,
+    "pH": 8.1,
+    "salinitas": 30.1,
+    "suhu": 29.8,
+    "do": 7.1,
+    "tss": 18,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Binuangeun",
+    "tahun": 2021,
+    "pH": 7.2,
+    "salinitas": 32.0,
+    "suhu": 28.0,
+    "do": 5.5,
+    "tss": 35,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Binuangeun",
+    "tahun": 2022,
+    "pH": 7.3,
+    "salinitas": 32.2,
+    "suhu": 28.2,
+    "do": 5.6,
+    "tss": 33,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Binuangeun",
+    "tahun": 2023,
+    "pH": 7.2,
+    "salinitas": 32.0,
+    "suhu": 28.5,
+    "do": 5.5,
+    "tss": 31,
+    "status": "Aktual"
+  },
+  {
+    "lokasi": "Binuangeun",
+    "tahun": 2024,
+    "pH": 7.2,
+    "salinitas": 32.0,
+    "suhu": 28.5,
+    "do": 5.5,
+    "tss": 31,
+    "status": "Aktual"
+  }
+]
+

@@ -1,0 +1,12 @@
+[
+  { "lokasi": "Pantai Palm Cibeureum", "tahun": 2021, "koordinat": { "lat": -6.117266, "lng": 105.87144 }, "salinitas": 33, "kecerahan": 0.5, "do": 7.2, "tss": 35, "amonia": 0.15, "ortofosfat": 0.005 },
+  { "lokasi": "Pantai Palm Cibeureum", "tahun": 2022, "koordinat": { "lat": -6.117266, "lng": 105.87144 }, "salinitas": 31, "kecerahan": 1, "do": 6.5, "tss": 25, "amonia": 0.2, "ortofosfat": 0.01 },
+  { "lokasi": "Pantai Palm Cibeureum", "tahun": 2023, "koordinat": { "lat": -6.117266, "lng": 105.87144 }, "salinitas": 34, "kecerahan": 3, "do": 8, "tss": 15, "amonia": 0.05, "ortofosfat": 0.02 },
+  { "lokasi": "Pantai Palm Cibeureum", "tahun": 2024, "koordinat": { "lat": -6.117266, "lng": 105.87144 }, "salinitas": 32.5, "kecerahan": 2, "do": 7, "tss": 20, "amonia": 0.08, "ortofosfat": 0.015 },
+  { "lokasi": "Pantai Palm Cibeureum", "tahun": 2025, "koordinat": { "lat": -6.117266, "lng": 105.87144 }, "salinitas": 32, "kecerahan": 0.25, "do": 6.96, "tss": 40.67, "amonia": 0.101, "ortofosfat": 0 },
+  { "lokasi": "Pantai Pasir Putih", "tahun": 2021, "koordinat": { "lat": -6.128446, "lng": 105.863222 }, "salinitas": 32.5, "kecerahan": 0.4, "do": 6.8, "tss": 28, "amonia": 0.12, "ortofosfat": 0.006 },
+  { "lokasi": "Pantai Pasir Putih", "tahun": 2022, "koordinat": { "lat": -6.128446, "lng": 105.863222 }, "salinitas": 31.8, "kecerahan": 0.9, "do": 6.6, "tss": 24, "amonia": 0.18, "ortofosfat": 0.012 },
+  { "lokasi": "Pantai Pasir Putih", "tahun": 2023, "koordinat": { "lat": -6.128446, "lng": 105.863222 }, "salinitas": 33.5, "kecerahan": 2.5, "do": 7.5, "tss": 18, "amonia": 0.09, "ortofosfat": 0.01 },
+  { "lokasi": "Pantai Pasir Putih", "tahun": 2024, "koordinat": { "lat": -6.128446, "lng": 105.863222 }, "salinitas": 34.2, "kecerahan": 3.4, "do": 7.9, "tss": 16, "amonia": 0.07, "ortofosfat": 0.013 },
+  { "lokasi": "Pantai Pasir Putih", "tahun": 2025, "koordinat": { "lat": -6.128446, "lng": 105.863222 }, "salinitas": 32.8, "kecerahan": 0.3, "do": 6.9, "tss": 30, "amonia": 0.11, "ortofosfat": 0.007 }
+]

@@ -1,0 +1,1082 @@
+{
+  "records": [
+    {
+      "lokasi": "Pantai Palm Cibeureum",
+      "tahun": 2021,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.117266,
+        "lng": 105.87144
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PALM CIBEUREUM MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 33,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 0.5,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 7.2,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 35,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.15,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.005,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Palm Cibeureum",
+      "tahun": 2022,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.117266,
+        "lng": 105.87144
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PALM CIBEUREUM MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 31,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 1,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 6.5,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 25,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.2,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.01,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Palm Cibeureum",
+      "tahun": 2023,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.117266,
+        "lng": 105.87144
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PALM CIBEUREUM MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 34,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 3,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 8,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 15,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.05,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.02,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Palm Cibeureum",
+      "tahun": 2024,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.117266,
+        "lng": 105.87144
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PALM CIBEUREUM MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 32.5,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 2,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 7,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 20,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.08,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.015,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Palm Cibeureum",
+      "tahun": 2025,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.117266,
+        "lng": 105.87144
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PALM CIBEUREUM MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 32,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 0.25,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 6.96,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 40.67,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.101,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Pasir Putih",
+      "tahun": 2021,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.128446,
+        "lng": 105.863222
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PASIR PUTIH MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 32.5,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 0.4,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 6.8,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 28,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.12,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.006,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Pasir Putih",
+      "tahun": 2022,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.128446,
+        "lng": 105.863222
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PASIR PUTIH MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 31.8,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 0.9,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 6.6,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 24,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.18,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.012,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Pasir Putih",
+      "tahun": 2023,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.128446,
+        "lng": 105.863222
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PASIR PUTIH MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 33.5,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 2.5,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 7.5,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 18,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.09,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.01,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Pasir Putih",
+      "tahun": 2024,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.128446,
+        "lng": 105.863222
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PASIR PUTIH MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 34.2,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 3.4,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 7.9,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 16,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.07,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.013,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Pasir Putih",
+      "tahun": 2025,
+      "bulan": "Mei",
+      "koordinat": {
+        "lat": -6.128446,
+        "lng": 105.863222
+      },
+      "sumber": "[20251023] REKAP DATA KUALITAS LINGKUNGAN LOKASI PANTAI PASIR PUTIH MEI 2025.xlsx",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 32.8,
+          "nilaiOptimal": 34,
+          "satuan": "‰"
+        },
+        "Kecerahan": {
+          "nilai": 0.3,
+          "nilaiOptimal": 5,
+          "satuan": "m"
+        },
+        "DO": {
+          "nilai": 6.9,
+          "nilaiOptimal": 5,
+          "satuan": "mg/L"
+        },
+        "TSS": {
+          "nilai": 30,
+          "nilaiOptimal": 20,
+          "satuan": "mg/L"
+        },
+        "Amonia": {
+          "nilai": 0.11,
+          "nilaiOptimal": 0.3,
+          "satuan": "mg/L NH3-N"
+        },
+        "Ortofosfat": {
+          "nilai": 0.007,
+          "nilaiOptimal": 0.015,
+          "satuan": "mg/L"
+        }
+      }
+    },
+    {
+      "lokasi": "data_uji",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {}
+    },
+    {
+      "lokasi": "data_numerik",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "data_numerik",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Palm Cibeureum",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 32,
+          "nilaiOptimal": 34,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": 0.25,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": 6.96,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": 40.67,
+          "nilaiOptimal": 20,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": 0.101,
+          "nilaiOptimal": 0.3,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": 0,
+          "nilaiOptimal": 0.015,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Pasir Putih",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 34,
+          "nilaiOptimal": 34,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": 0.3,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": 6.82,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": 10.67,
+          "nilaiOptimal": 20,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": 0.05,
+          "nilaiOptimal": 0.3,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": 0.516,
+          "nilaiOptimal": 0.015,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "prediksi_gabungan",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "df_rata",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {}
+    },
+    {
+      "lokasi": "data_uji",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {}
+    },
+    {
+      "lokasi": "data_numerik",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "data_numerik",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Palm Cibeureum",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 32,
+          "nilaiOptimal": 34,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": 0.25,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": 6.96,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": 40.67,
+          "nilaiOptimal": 20,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": 0.101,
+          "nilaiOptimal": 0.3,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": 0,
+          "nilaiOptimal": 0.015,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "Pantai Pasir Putih",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": 34,
+          "nilaiOptimal": 34,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": 0.3,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": 6.82,
+          "nilaiOptimal": 5,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": 10.67,
+          "nilaiOptimal": 20,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": 0.05,
+          "nilaiOptimal": 0.3,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": 0.516,
+          "nilaiOptimal": 0.015,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "prediksi_gabungan",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {
+        "Salinitas": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Kecerahan": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "DO": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "TSS": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Amonia": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        },
+        "Ortofosfat": {
+          "nilai": null,
+          "nilaiOptimal": null,
+          "satuan": ""
+        }
+      }
+    },
+    {
+      "lokasi": "df_rata",
+      "tahun": 2025,
+      "koordinat": {
+        "lat": null,
+        "lng": null
+      },
+      "sumber": "imported-from-notebook",
+      "parameters": {}
+    }
+  ],
+  "historical": {
+    "Pantai Palm Cibeureum": {
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "Salinitas": [
+        33,
+        31,
+        34,
+        32.5,
+        32,
+        32,
+        32
+      ],
+      "Kecerahan": [
+        0.5,
+        1,
+        3,
+        2,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "DO": [
+        7.2,
+        6.5,
+        8,
+        7,
+        6.96,
+        6.96,
+        6.96
+      ],
+      "TSS": [
+        35,
+        25,
+        15,
+        20,
+        40.67,
+        40.67,
+        40.67
+      ],
+      "Amonia": [
+        0.15,
+        0.2,
+        0.05,
+        0.08,
+        0.101,
+        0.101,
+        0.101
+      ],
+      "Ortofosfat": [
+        0.005,
+        0.01,
+        0.02,
+        0.015,
+        0,
+        0,
+        0
+      ]
+    },
+    "Pantai Pasir Putih": {
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "Salinitas": [
+        32.5,
+        31.8,
+        33.5,
+        34.2,
+        32.8,
+        34,
+        34
+      ],
+      "Kecerahan": [
+        0.4,
+        0.9,
+        2.5,
+        3.4,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "DO": [
+        6.8,
+        6.6,
+        7.5,
+        7.9,
+        6.9,
+        6.82,
+        6.82
+      ],
+      "TSS": [
+        28,
+        24,
+        18,
+        16,
+        30,
+        10.67,
+        10.67
+      ],
+      "Amonia": [
+        0.12,
+        0.18,
+        0.09,
+        0.07,
+        0.11,
+        0.05,
+        0.05
+      ],
+      "Ortofosfat": [
+        0.006,
+        0.012,
+        0.01,
+        0.013,
+        0.007,
+        0.516,
+        0.516
+      ]
+    },
+    "data_uji": {
+      "years": [
+        2025
+      ]
+    },
+    "data_numerik": {
+      "years": [
+        2025
+      ],
+      "Salinitas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "Kecerahan": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "DO": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "TSS": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "Amonia": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "Ortofosfat": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "prediksi_gabungan": {
+      "years": [
+        2025
+      ],
+      "Salinitas": [
+        null,
+        null
+      ],
+      "Kecerahan": [
+        null,
+        null
+      ],
+      "DO": [
+        null,
+        null
+      ],
+      "TSS": [
+        null,
+        null
+      ],
+      "Amonia": [
+        null,
+        null
+      ],
+      "Ortofosfat": [
+        null,
+        null
+      ]
+    },
+    "df_rata": {
+      "years": [
+        2025
+      ]
+    }
+  }
+}

@@ -1,0 +1,304 @@
+/* Material Symbols Font */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    font-size: 24px;
+}
+
+/* Body Styles */
+body {
+    min-height: max(884px, 100dvh);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Toggle Button */
+.dark-mode-toggle {
+    position: relative;
+    width: 60px;
+    height: 30px;
+    background: #ccc;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dark-mode-toggle.active {
+    background: #0da2f2;
+}
+
+.dark-mode-toggle::after {
+    content: '';
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: white;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.3s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.dark-mode-toggle.active::after {
+    transform: translateX(30px);
+}
+
+/* Chart Container Styles */
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chart-container svg {
+    width: 100%;
+    height: 100%;
+    max-height: 300px;
+}
+
+/* Line Chart Styles */
+.line-chart-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    padding: 1rem 0;
+}
+
+.line-chart-container svg {
+    width: 100%;
+    height: 100%;
+}
+
+.line-chart-path {
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+    transition: stroke 0.3s ease;
+}
+
+.line-chart-area {
+    opacity: 0.2;
+    transition: fill 0.3s ease;
+}
+
+/* Bar Chart Styles */
+.bar-chart-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    align-items: end;
+    padding: 2rem 0 1rem;
+    min-height: 200px;
+}
+
+.bar-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bar {
+    width: 100%;
+    background: linear-gradient(to top, rgba(13, 162, 242, 0.3), rgba(13, 162, 242, 0.2));
+    border-radius: 0.5rem 0.5rem 0 0;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.bar:hover {
+    opacity: 0.8;
+    transform: scaleY(1.05);
+    transform-origin: bottom;
+}
+
+.bar-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: inherit;
+}
+
+.bar-value {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.75rem;
+    font-weight: 600;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.bar:hover .bar-value {
+    opacity: 1;
+}
+
+/* Prediction Chart Styles */
+.prediction-chart {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+    align-items: end;
+    padding: 2rem 0 1rem;
+    min-height: 250px;
+    border-left: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+}
+
+.prediction-bar {
+    width: 100%;
+    border-radius: 0.5rem 0.5rem 0 0;
+    transition: all 0.3s ease;
+    position: relative;
+    background: linear-gradient(to top, rgba(5, 118, 179, 0.4), rgba(5, 118, 179, 0.2));
+}
+
+.prediction-bar.future {
+    background: linear-gradient(to top, rgba(5, 118, 179, 0.8), rgba(5, 118, 179, 0.6));
+}
+
+.prediction-bar:hover {
+    opacity: 0.9;
+    transform: translateY(-5px);
+}
+
+.prediction-bar-value {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Chart Image Styles */
+.chart-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0.5rem;
+}
+
+/* Regression Line Animation */
+.regression-line {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: drawLine 2s ease-out forwards;
+}
+
+@keyframes drawLine {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* Responsive Chart Adjustments */
+@media (max-width: 640px) {
+    .bar-chart-container,
+    .prediction-chart {
+        gap: 0.5rem;
+        padding: 1.5rem 0 0.5rem;
+    }
+    
+    .chart-container svg {
+        max-height: 200px;
+    }
+    
+    .line-chart-container {
+        min-height: 150px;
+    }
+}
+
+/* Animation for charts */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.chart-container,
+.bar-chart-container,
+.line-chart-container,
+.prediction-chart {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Custom scrollbar for tables */
+.overflow-x-auto::-webkit-scrollbar {
+    height: 8px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background: rgba(13, 162, 242, 0.3);
+    border-radius: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+    background: rgba(13, 162, 242, 0.5);
+}
+
+/* Dark mode scrollbar */
+.dark .overflow-x-auto::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.dark .overflow-x-auto::-webkit-scrollbar-thumb {
+    background: rgba(13, 162, 242, 0.4);
+}
+
+.dark .overflow-x-auto::-webkit-scrollbar-thumb:hover {
+    background: rgba(13, 162, 242, 0.6);
+}
+
+/* Smooth transitions for theme changes */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Loading animation for predictions */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.loading {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Tooltip styles */
+.tooltip {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.tooltip.show {
+    opacity: 1;
+}

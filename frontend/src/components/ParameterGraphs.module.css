@@ -1,0 +1,148 @@
+/* ParameterGraphs Component Styles */
+
+.chartsContainer {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.tabButtons {
+	display: flex;
+	gap: 8px;
+	border-bottom: 1px solid #d1d5db;
+	padding-bottom: 16px;
+}
+
+.tabButton {
+	padding: 8px 24px;
+	font-size: 16px;
+	font-weight: 600;
+	border: none;
+	background: none;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	border-bottom: 2px solid transparent;
+}
+
+.tabButton.active {
+	border-bottom-color: #0077b6;
+	color: #0077b6;
+}
+
+.tabButton.inactive {
+	border-bottom-color: transparent;
+	color: #4b5563;
+}
+
+.tabButton.inactive:hover {
+	color: #0077b6;
+}
+
+.chartContainer {
+	background: white;
+	padding: 24px;
+	border-radius: 12px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.chartTitle {
+	font-size: 20px;
+	font-weight: bold;
+	color: #111;
+	margin-bottom: 16px;
+}
+
+.chartEmptyState {
+	height: 400px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #999;
+	font-size: 16px;
+	background: #fafafa;
+	border-radius: 8px;
+}
+
+.tooltipContent {
+	background-color: rgba(255, 255, 255, 0.95);
+	border-radius: 8px;
+	padding: 12px;
+	border: 1px solid #e5e7eb;
+}
+
+.insightsGrid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+	margin-top: 24px;
+	background: #f3f4f6;
+	padding: 16px;
+	border-radius: 8px;
+}
+
+.insightCard {
+	background: white;
+	padding: 12px;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.insightLabel {
+	font-size: 12px;
+	color: #666;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.insightValue {
+	font-size: 20px;
+	font-weight: bold;
+	color: #0077b6;
+}
+
+.insightSubtext {
+	font-size: 12px;
+	color: #999;
+	margin-top: 4px;
+}
+
+.qualityStatus {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 16px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.qualityStatus.good {
+	background: rgba(22, 163, 74, 0.1);
+	color: #15803d;
+}
+
+.qualityStatus.fair {
+	background: rgba(202, 138, 4, 0.1);
+	color: #a16207;
+}
+
+.qualityStatus.poor {
+	background: rgba(220, 38, 38, 0.1);
+	color: #991b1b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.tabButtons {
+		overflow-x: auto;
+		padding-bottom: 12px;
+	}
+
+	.tabButton {
+		padding: 8px 16px;
+		font-size: 14px;
+		white-space: nowrap;
+	}
+
+	.insightsGrid {
+		grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	}
+}
